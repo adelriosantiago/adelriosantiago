@@ -14,16 +14,8 @@ Welcome to my GitHub profile! Explore my repositories, projects, and contributio
 
 ## Stats
 
-<div align="center">
-<a href="https://github.com/adelriosantiago">
-  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="profile details"/>
-</a>
-<a href="https://github.com/adelriosantiago">
-  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="repos per language"/>
-  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="most commit language"/>
-</a>
-<a href="https://github.com/adelriosantiago">
-  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="stats"/>
-  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" alt="productive time"/>
-</a>
-</div>
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adelriosantiago&theme=ayu_mirage&animation=draw&duration=1)
+![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adelriosantiago&theme=ayu_mirage&animation=draw&duration=1)
+![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=adelriosantiago&theme=ayu_mirage&animation=draw&duration=1)
+![](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adelriosantiago&theme=ayu_mirage&animation=draw&duration=1)
+![](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=adelriosantiago&theme=ayu_mirage&animation=draw&duration=1&utcOffset=0)
