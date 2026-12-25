@@ -2,7 +2,8 @@
 
 Welcome to my GitHub profile! Explore my repositories, projects, and contributions below.
 
-[![GitHub followers](https://img.shields.io/github/followers/adelriosantiago?style=social)](https://github.com/adelriosantiago?tab=followers) [![GitHub stars](https://img.shields.io/github/stars/adelriosantiago?style=social)](https://github.com/adelriosantiago?tab=repositories) [![Repositories](https://img.shields.io/badge/GitHub-Repositories-181717?style=flat&logo=github)](https://github.com/adelriosantiago?tab=repositories)
+[![GitHub followers](https://img.shields.io/github/followers/adelriosantiago?style=social)](https://github.com/adelriosantiago?tab=followers) [![GitHub stars](https://img.shields.io/github/stars/adelriosantiago?style=social)](https://github.com/adelriosantiago?tab=repositories) [![Repositories](https://img.shields.io/badge/GitHub-Repositories-181717?style=flat&logo=github)](https://github.com/adelriosantiago?tab=repositories) ![Stack Exchange reputation](https://img.shields.io/stackexchange/stackoverflow/r/1996066)
+
 
 ## Technology
 
